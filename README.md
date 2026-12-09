@@ -45,6 +45,10 @@ Abra o `index.html` no navegador. O botão "EN" troca para inglês. O link com `
 3. Envie os arquivos deste repositório (menos o README.md), mantendo as pastas.
 4. Confira se o `index.html` ficou direto dentro da pasta.
 
+## Publicação
+- Prévia em https://opengroup.com.br/std2027/ (publicada do main pela Hostinger; cada atualização no main vai para o ar).
+- A página está escondida dos buscadores (`<meta name="robots" content="noindex, nofollow">` no `index.html` e no `privacidade.html`). Remover no lançamento.
+
 ## O que falta
 - Link do Google Forms e os códigos dos campos (eu preencho em `js/evento.js`).
 - Logo oficial do The Open Group em SVG, de preferência também na versão branca (pedir ao Marketing).
